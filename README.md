@@ -4,6 +4,8 @@ App para formalizar trocas de plantão em hospitais: a troca nasce no WhatsApp, 
 
 Por enquanto há a apresentação e uma demonstração com dados inventados. O app ainda não foi programado.
 
+[Apresentação](https://cristovaoolegario.github.io/troca-plantoes/) e [demonstração](https://cristovaoolegario.github.io/troca-plantoes/demo/) no ar. Cada envio para `main` publica o site de novo.
+
 ## Ver no computador
 
 Só precisa do Go.

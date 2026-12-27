@@ -95,7 +95,7 @@ Função, conflito, limite mensal, antecedência, descanso, horas na semana e me
 Justificativa, recusa com motivo, pessoa substituta para aprovar e avisos por e-mail.
 **Pronto quando:** aprovar muda as duas agendas e o limite do mês; aprovar com aviso exige justificativa; o comprovante traz os campos dos dois formulários reais.
 
-> **Aqui dá para mostrar às suas entrevistadas o app funcionando,** com dados inventados.
+> **Aqui dá para mostrar a quem foi entrevistado o app funcionando,** com dados inventados.
 
 ### 6. Casos especiais
 **Telas:** Plantões devidos, Registro tardio.
@@ -140,6 +140,6 @@ O app funciona com o valor sugerido, mas um erro aqui gera avisos errados.
 
 ## Decisões suas, por momento
 
-- **Agora:** aprovar este plano. O repositório começa privado.
+- **Agora:** aprovar este plano.
 - **Antes da etapa 7:** nome do app, endereço na internet e servidor. Recomendo dados guardados no Brasil. Os preços serão pesquisados nessa hora.
 - **Antes do piloto:** hospital, setor, autorização e quem responde pelos dados.
