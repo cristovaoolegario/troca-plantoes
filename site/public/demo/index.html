@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Demonstração da troca de plantão</title>
+<link rel="stylesheet" href="demo.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<aside class="guia" aria-label="Passeio guiado">
+<a class="voltar" href="../">Voltar para a apresentação</a>
+<div id="guia" aria-live="polite"></div>
+<div class="quem" role="group" aria-label="Ver o app como" id="quem"></div>
+</aside>
+<main id="app" class="tela"></main>
+<footer class="rodape">
+<a class="so-celular" href="../">Voltar para a apresentação</a>
+<p>Pessoas, hospitais e números são inventados. Nada do que você faz aqui é guardado ou enviado.</p>
+<button type="button" class="texto" data-acao="recomecar">Recomeçar a demonstração</button>
+</footer>
+<noscript><p>A demonstração precisa de JavaScript.</p></noscript>
+</body>
+</html>
